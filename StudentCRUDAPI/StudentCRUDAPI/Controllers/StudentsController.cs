@@ -71,5 +71,22 @@ namespace StudentCRUDAPI.Controllers
             }
 
         }
+
+        [HttpPut("{id}")] // PUT /api/students/{id}
+        public ActionResult<Student> UpdateStudent(int id, [FromBody] Student student)
+        {
+           if(id != student.StudentId)
+            {
+                return BadRequest();
+            }
+
+           db.Students.Update(student);
+           db.SaveChanges();
+
+           return Ok(student);
+
+        }
+
+
     }
 }

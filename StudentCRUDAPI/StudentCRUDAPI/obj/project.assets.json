@@ -4810,11 +4810,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "Z:\\Semester 04 (AI)\\Azure and Web Services\\Classwork\\2505E3\\StudentCRUDAPI\\StudentCRUDAPI\\StudentCRUDAPI.csproj",
+      "projectUniqueName": "Z:\\Semester 04 (AI)\\Azure and Web Services\\Classwork\\2505E3\\be\\StudentCRUDAPI\\StudentCRUDAPI\\StudentCRUDAPI.csproj",
       "projectName": "StudentCRUDAPI",
-      "projectPath": "Z:\\Semester 04 (AI)\\Azure and Web Services\\Classwork\\2505E3\\StudentCRUDAPI\\StudentCRUDAPI\\StudentCRUDAPI.csproj",
+      "projectPath": "Z:\\Semester 04 (AI)\\Azure and Web Services\\Classwork\\2505E3\\be\\StudentCRUDAPI\\StudentCRUDAPI\\StudentCRUDAPI.csproj",
       "packagesPath": "C:\\Users\\maazulhaq\\.nuget\\packages\\",
-      "outputPath": "Z:\\Semester 04 (AI)\\Azure and Web Services\\Classwork\\2505E3\\StudentCRUDAPI\\StudentCRUDAPI\\obj\\",
+      "outputPath": "Z:\\Semester 04 (AI)\\Azure and Web Services\\Classwork\\2505E3\\be\\StudentCRUDAPI\\StudentCRUDAPI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -4906,7 +4906,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

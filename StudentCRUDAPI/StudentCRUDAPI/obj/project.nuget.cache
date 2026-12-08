@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "5uL2Mv4hAYM=",
+  "dgSpecHash": "Rv4EdYzMBfc=",
   "success": true,
-  "projectFilePath": "Z:\\Semester 04 (AI)\\Azure and Web Services\\Classwork\\2505E3\\StudentCRUDAPI\\StudentCRUDAPI\\StudentCRUDAPI.csproj",
+  "projectFilePath": "Z:\\Semester 04 (AI)\\Azure and Web Services\\Classwork\\2505E3\\be\\StudentCRUDAPI\\StudentCRUDAPI\\StudentCRUDAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\maazulhaq\\.nuget\\packages\\azure.core\\1.41.0\\azure.core.1.41.0.nupkg.sha512",
     "C:\\Users\\maazulhaq\\.nuget\\packages\\azure.identity\\1.12.1\\azure.identity.1.12.1.nupkg.sha512",
